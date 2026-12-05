@@ -227,6 +227,8 @@ body:not(.ads-on) .adslot{display:none!important}
  #scrResults{padding-top:calc(env(safe-area-inset-top,0px) + 12px)}
  #scrResults .panel.res{align-self:end;margin-top:48px}
 }
+/* 1205 QA polish: Share stays off from Retry/start through play (zgShare updates a few frames late); shown on menus, pause and results */
+body:has(#hud:not(.hidden)):not(:has(#scrPause:not(.hidden))):not(:has(#scrResults:not(.hidden))) #zgShare{display:none!important}
 </style><meta name="google-adsense-account" content="ca-pub-1924890349431110">
 <!--zg-ld--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Skyfire Squadron", "url": "https://zaibgames.com/skyfire-squadron/", "description": "Skyfire Squadron by Zaib: a cartoony airplane fighter. Drag to fly, auto-fire at enemy planes and drop bombs on battleships, carriers, submarines and island guns across 32 missions in sunny seas, palm isles, frosty fjords and a thunder night. Unlock 5 planes, upgrade, recruit wingmen and beat giant multi-part bosses. Free in your browser.", "genre": "Shooter", "applicationCategory": "Game", "operatingSystem": "Any", "gamePlatform": ["Web browser", "Mobile web browser"], "playMode": "SinglePlayer", "inLanguage": "en", "isAccessibleForFree": true, "author": {"@type": "Person", "name": "Zaib"}, "publisher": {"@type": "Organization", "name": "Games by Zaib", "url": "https://zaibgames.com/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "image": "https://zaibgames.com/skyfire-squadron/screenshot.png"}</script><!--/zg-ld-->
 </head>
